@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import SivPlateSearch from '../components/SivPlateSearch';
+import TireDimensionSearch from '../components/TireDimensionSearch';
 
 export default function HomePage() {
   const navigate = useNavigate();
@@ -21,7 +21,7 @@ export default function HomePage() {
             </p>
 
             <div className="hero-cta-buttons">
-              <Link to="/pneus" className="btn-hero-primary">🔍 Pneus par Plaque</Link>
+              <Link to="/pneus" className="btn-hero-primary">🔍 Trouver mes Pneus</Link>
               <Link to="/services" className="btn-hero-secondary">🛠️ Nos Prestations</Link>
             </div>
 
@@ -65,10 +65,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* RECHERCHE RAPIDE SIV */}
-      <section className="section section-plate-search">
+      {/* RECHERCHE PAR DIMENSIONS DE PNEUS */}
+      <section className="section section-dimension-search" id="recherche-dimensions">
         <div className="container">
-          <SivPlateSearch onApply={() => navigate('/pneus')} />
+          <TireDimensionSearch onApply={() => navigate('/pneus')} />
         </div>
       </section>
 
@@ -87,7 +87,7 @@ export default function HomePage() {
               <div className="service-icon-wrap">🛞</div>
               <div className="service-content">
                 <h3>Vente & Montage de Pneus</h3>
-                <p>Retrouvez les plus grandes marques (Michelin, Continental, Bridgestone, Goodyear, Pirelli) à prix garagiste compétitif avec montage sur place.</p>
+                <p>Retrouvez 3 niveaux de gammes adaptés à votre budget : <strong>💰 Budget</strong> (Tomket, Sailun, Tracmax, Westlake), <strong>🔵 Milieu de gamme</strong> (Hankook, Falken, Uniroyal...) et <strong>⚫ Premium</strong> (Michelin, Continental, Pirelli...) avec montage sur place.</p>
                 <div className="service-price-row" style={{ marginTop: '1.5rem' }}>
                   <div className="service-price">Montage dès <strong>15 €</strong></div>
                   <Link to="/pneus" className="btn-add-service primary">Accéder au Catalogue →</Link>

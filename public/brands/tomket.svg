@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#18181b"/>
+  <!-- Tomket Red Lion / Shield icon -->
+  <g transform="translate(12, 10)">
+    <polygon points="10,2 19,6 19,16 10,21 1,16 1,6" fill="#dc2626"/>
+    <!-- Stylized T -->
+    <path d="M 4,7 L 16,7 L 16,10 L 12,10 L 12,17 L 8,17 L 8,10 L 4,10 Z" fill="#ffffff"/>
+  </g>
+  <!-- TOMKET wordmark -->
+  <text x="36" y="26" fill="#ffffff" font-family="'Arial Black', sans-serif" font-weight="900" font-style="italic" font-size="16" letter-spacing="1.2">TOMKET</text>
+  <text x="122" y="26" fill="#dc2626" font-family="'Arial Black', sans-serif" font-weight="900" font-style="italic" font-size="10">TIRES</text>
+</svg>

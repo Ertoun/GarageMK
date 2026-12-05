@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#ffd100"/>
+  <!-- PIRELLI with elongated P bar -->
+  <g transform="translate(14, 6)">
+    <!-- Red P with bar stretching over the word -->
+    <path d="M 6,6 L 140,6 C 142,6 142,9 140,9 L 26,9 C 28,10 29,12 29,15 C 29,19 26,22 20,22 L 13,22 L 13,28 L 6,28 Z" fill="#d52b1e"/>
+    <path d="M 13,11 L 19,11 C 22,11 23,12 23,15 C 23,18 22,18 19,18 L 13,18 Z" fill="#ffd100"/>
+    <!-- IRELLI letters in Red -->
+    <text x="32" y="25" fill="#d52b1e" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="19" letter-spacing="1.5">IRELLI</text>
+  </g>
+</svg>

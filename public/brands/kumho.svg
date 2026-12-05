@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Red Kumho wing/flag accent -->
+  <g transform="translate(14, 11)">
+    <polygon points="2,16 14,2 18,2 6,16" fill="#e60000"/>
+    <polygon points="12,16 20,6 24,6 16,16" fill="#ff4d4d"/>
+  </g>
+  <!-- KUMHO TYRE wordmark -->
+  <text x="44" y="26" fill="#1e293b" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="15" letter-spacing="1">KUMHO</text>
+  <text x="114" y="26" fill="#e60000" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="11" letter-spacing="1">TYRE</text>
+</svg>

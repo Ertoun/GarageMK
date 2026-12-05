@@ -49,7 +49,7 @@ export default function Navbar() {
             </li>
             <li>
               <NavLink to="/pneus" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMobile}>
-                Pneus & Plaque
+                Pneus & Dimensions
               </NavLink>
             </li>
             <li>

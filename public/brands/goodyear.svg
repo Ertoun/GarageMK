@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#002b7f"/>
+  <!-- GOOD -->
+  <text x="14" y="26" fill="#ffd100" font-family="'Arial Black', sans-serif" font-weight="900" font-style="italic" font-size="16" letter-spacing="1">GOOD</text>
+  <!-- Wingfoot Hermes Icon in Gold -->
+  <g transform="translate(68, 10)">
+    <path d="M 3,14 C 4,11 6,10 9,10 L 11,8 C 8,7 6,4 4,2 C 7,3 10,6 12,9 L 14,9 L 18,15 L 14,17 L 9,16 C 6,16 4,15 3,14 Z" fill="#ffd100"/>
+    <path d="M 7,6 C 9,8 11,10 13,11" stroke="#ffffff" stroke-width="0.8" fill="none"/>
+  </g>
+  <!-- YEAR -->
+  <text x="96" y="26" fill="#ffd100" font-family="'Arial Black', sans-serif" font-weight="900" font-style="italic" font-size="16" letter-spacing="1">YEAR</text>
+</svg>

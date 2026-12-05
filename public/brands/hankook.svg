@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#111827"/>
+  <!-- Orange angled aerodynamic wing -->
+  <g transform="translate(12, 11)">
+    <polygon points="0,18 10,2 18,2 8,18" fill="#ff5500"/>
+    <polygon points="7,18 15,4 21,4 13,18" fill="#ffa200"/>
+  </g>
+  <!-- Hankook wordmark in white/orange -->
+  <text x="38" y="26" fill="#ffffff" font-family="'Helvetica Neue', 'Arial Black', sans-serif" font-weight="900" font-style="italic" font-size="16.5" letter-spacing="0.8">напкоок</text>
+  <text x="38" y="26" fill="#ffffff" font-family="'Helvetica Neue', 'Arial Black', sans-serif" font-weight="900" font-style="italic" font-size="16.5" letter-spacing="0.8">Hankook</text>
+</svg>

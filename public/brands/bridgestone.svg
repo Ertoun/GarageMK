@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Stylized Bridgestone B with red triangle -->
+  <g transform="translate(10, 9)">
+    <path d="M 4,4 L 14,4 C 18,4 20,6 20,9 C 20,11 18,12 16,13 C 19,14 21,16 21,19 C 21,22 18,24 14,24 L 4,24 Z" fill="#000000"/>
+    <path d="M 8,8 L 13,8 C 15,8 16,9 16,10.5 C 16,12 15,13 13,13 L 8,13 Z" fill="#ffffff"/>
+    <path d="M 8,15 L 14,15 C 16,15 17,16 17,17.5 C 17,19 16,20 14,20 L 8,20 Z" fill="#ffffff"/>
+    <!-- Iconic Red Triangle in B -->
+    <polygon points="12,7 18,13 12,13" fill="#e30613"/>
+  </g>
+  <!-- BRIDGESTONE typography -->
+  <text x="36" y="26" fill="#000000" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="14.5" letter-spacing="1">BRIDGESTONE</text>
+</svg>

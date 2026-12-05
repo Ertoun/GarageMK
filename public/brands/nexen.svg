@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#4a154b"/>
+  <!-- Nexen Tire modern geometric mark -->
+  <g transform="translate(14, 11)">
+    <polygon points="2,18 8,2 14,2 8,18" fill="#e01e5a"/>
+    <polygon points="12,18 18,2 24,2 18,18" fill="#ffffff"/>
+  </g>
+  <!-- NEXEN TIRE -->
+  <text x="44" y="26" fill="#ffffff" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="2">NEXEN</text>
+  <text x="120" y="26" fill="#e01e5a" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="10" letter-spacing="1">TIRE</text>
+</svg>

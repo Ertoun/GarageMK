@@ -192,7 +192,7 @@ export default function BookingPage() {
                       style={{ textTransform: 'uppercase' }}
                     />
                   </div>
-                  <small className="field-hint">Requis pour préparer les pièces adaptées à votre véhicule.</small>
+                  <small className="field-hint">Indispensable pour identifier votre véhicule lors de votre passage au garage.</small>
                 </div>
 
                 <div className="form-row-2">

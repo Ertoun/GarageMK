@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <defs>
+    <linearGradient id="michBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#002b66"/>
+      <stop offset="100%" stop-color="#001a40"/>
+    </linearGradient>
+  </defs>
+  <!-- Background badge -->
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="url(#michBlue)"/>
+  <!-- Yellow underline accent -->
+  <rect x="8" y="33" width="154" height="3.5" rx="1.5" fill="#ffd100"/>
+  <!-- Michelin Bibendum mini icon -->
+  <g transform="translate(10, 8)">
+    <circle cx="10" cy="8" r="6" fill="#ffd100"/>
+    <path d="M 5,16 C 5,13 15,13 15,16 Z" fill="#ffffff"/>
+    <circle cx="10" cy="8" r="4.5" fill="#ffffff"/>
+    <circle cx="9" cy="7.5" r="1" fill="#002b66"/>
+    <circle cx="12" cy="7.5" r="1" fill="#002b66"/>
+    <path d="M 8.5,10 Q 10.5,11.5 12.5,10" stroke="#002b66" stroke-width="0.8" fill="none"/>
+  </g>
+  <!-- Typography -->
+  <text x="35" y="25" fill="#ffffff" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-style="italic" font-size="20" letter-spacing="1.2">MICHELIN</text>
+</svg>

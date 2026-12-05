@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#0b132b"/>
+  <!-- Falken Racing Stripes (Teal & Red) -->
+  <g transform="translate(14, 11)">
+    <polygon points="0,18 6,2 10,2 4,18" fill="#00a3e0"/>
+    <polygon points="6,18 12,2 16,2 10,18" fill="#00a3e0"/>
+    <polygon points="12,18 18,2 22,2 16,18" fill="#e30613"/>
+  </g>
+  <!-- FALKEN in bold italic -->
+  <text x="44" y="26" fill="#ffffff" font-family="'Arial Black', sans-serif" font-weight="900" font-style="italic" font-size="16" letter-spacing="1.5">FALKEN</text>
+</svg>

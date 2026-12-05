@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#ffa000"/>
+  <!-- Prancing horse emblem circle -->
+  <g transform="translate(10, 8)">
+    <circle cx="13" cy="13" r="12" fill="#000000"/>
+    <!-- Stylized horse outline in orange -->
+    <path d="M 11,20 L 12,16 L 15,16 L 17,14 L 16,11 L 18,9 L 16,7 L 14,8 L 13,7 L 13,10 L 10,13 L 8,12 L 8,14 L 10,16 Z" fill="#ffa000"/>
+  </g>
+  <!-- Continental Wordmark in Black bold -->
+  <text x="42" y="27" fill="#000000" font-family="'Helvetica Neue', 'Arial Black', sans-serif" font-weight="900" font-size="16.5" letter-spacing="0.5">Continental</text>
+</svg>

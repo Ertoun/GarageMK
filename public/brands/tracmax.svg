@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <rect x="1" y="2" width="168" height="38" rx="6" fill="#0f172a"/>
+  <!-- Tracmax Dynamic Chevron Logo -->
+  <g transform="translate(12, 11)">
+    <polygon points="0,18 8,2 14,2 6,18" fill="#0284c7"/>
+    <polygon points="8,18 16,2 22,2 14,18" fill="#38bdf8"/>
+  </g>
+  <!-- TRACMAX wordmark in bold italic -->
+  <text x="38" y="26" fill="#ffffff" font-family="'Arial Black', sans-serif" font-weight="900" font-style="italic" font-size="16" letter-spacing="1">TRACMAX</text>
+</svg>
